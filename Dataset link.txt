@@ -1,0 +1,14 @@
+https://www.kaggle.com/datasets/theredlad/pannuke-dataset-experimental-data?select=train
+
+| Dataset        |    Images |
+| -------------- | --------: |
+| Training (75%) | **5,926** |
+| Testing (25%)  | **1,975** |
+| **Total**      | **7,901** |
+
+| Class        | Total              |
+| ------------ | -----------------: |
+| Neoplastic   |              2,633 |
+| Inflammatory |              2,633 |
+| Connective   |              2,635 |
+
